@@ -1,8 +1,8 @@
 [submodule "ivBlockCore"]
 	path = ivBlock/ivBlockCore
-	url = https://github.com/incuvolve/LeechBlockNG/
+	url = https://github.com/jgaeb/LeechBlockNG
 	branch = integration
 [submodule "ivBlock/ivBlockCore"]
 	path = ivBlock/ivBlockCore
-	url = https://github.com/incuvolve/LeechBlockNG
+	url = https://github.com/jgaeb/LeechBlockNG
 	branch = integration
