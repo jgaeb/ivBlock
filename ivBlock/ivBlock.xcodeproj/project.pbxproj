@@ -58,6 +58,10 @@
 		867FBC452E1B31640090CAFD /* lockdown.js in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1B2E1B31640090CAFD /* lockdown.js */; };
 		867FBC472E1B31640090CAFD /* options.html in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1D2E1B31640090CAFD /* options.html */; };
 		867FBC482E1B31640090CAFD /* common.js in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1E2E1B31640090CAFD /* common.js */; };
+		C911E8C1478F3D5B54F0703E /* focus.css in Resources */ = {isa = PBXBuildFile; fileRef = 0786B6A809C5FCB674118BA0 /* focus.css */; };
+		3460667611459125EFEAA937 /* schedule.html in Resources */ = {isa = PBXBuildFile; fileRef = 1A18B98CB334713B9EF6979B /* schedule.html */; };
+		D82A3879CD6354F6D37610E5 /* schedule-init.js in Resources */ = {isa = PBXBuildFile; fileRef = DA11F761E9C9B38D426FAF8C /* schedule-init.js */; };
+		5234FF218C12E29FF4A1B4C0 /* schedule.js in Resources */ = {isa = PBXBuildFile; fileRef = B08CD037679385AECA965F28 /* schedule.js */; };
 		DB6D38902325FC639EBCCD69 /* accountability.js in Resources */ = {isa = PBXBuildFile; fileRef = 899DFB1380536793ECCF59B5 /* accountability.js */; };
 		E32ECFA9B7EFF05BC67C527C /* strictness.js in Resources */ = {isa = PBXBuildFile; fileRef = 81A1089E64FAFD8228466676 /* strictness.js */; };
 		867FBC492E1B31640090CAFD /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1F2E1B31640090CAFD /* popup.css */; };
@@ -96,6 +100,10 @@
 		867FBC6F2E1B31640090CAFD /* lockdown.js in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1B2E1B31640090CAFD /* lockdown.js */; };
 		867FBC712E1B31640090CAFD /* options.html in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1D2E1B31640090CAFD /* options.html */; };
 		867FBC722E1B31640090CAFD /* common.js in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1E2E1B31640090CAFD /* common.js */; };
+		98DD348A020984AF2A429518 /* focus.css in Resources */ = {isa = PBXBuildFile; fileRef = 0786B6A809C5FCB674118BA0 /* focus.css */; };
+		6B97CAB7C3174D3483F688E8 /* schedule.html in Resources */ = {isa = PBXBuildFile; fileRef = 1A18B98CB334713B9EF6979B /* schedule.html */; };
+		18A7AE12E692AF7DD259920B /* schedule-init.js in Resources */ = {isa = PBXBuildFile; fileRef = DA11F761E9C9B38D426FAF8C /* schedule-init.js */; };
+		5288F8961EDD704A2181B9C5 /* schedule.js in Resources */ = {isa = PBXBuildFile; fileRef = B08CD037679385AECA965F28 /* schedule.js */; };
 		FEF73B7A9938637D66B1B1C1 /* accountability.js in Resources */ = {isa = PBXBuildFile; fileRef = 899DFB1380536793ECCF59B5 /* accountability.js */; };
 		EDD3FE3677ACBF13392BC792 /* strictness.js in Resources */ = {isa = PBXBuildFile; fileRef = 81A1089E64FAFD8228466676 /* strictness.js */; };
 		867FBC732E1B31640090CAFD /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1F2E1B31640090CAFD /* popup.css */; };
@@ -223,6 +231,10 @@
 		867FBC1B2E1B31640090CAFD /* lockdown.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = lockdown.js; path = ../../ivBlock/ivBlockCore/lockdown.js; sourceTree = "<group>"; };
 		867FBC1D2E1B31640090CAFD /* options.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = options.html; path = ../../ivBlock/ivBlockCore/options.html; sourceTree = "<group>"; };
 		867FBC1E2E1B31640090CAFD /* common.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = common.js; path = ../../ivBlock/ivBlockCore/common.js; sourceTree = "<group>"; };
+		0786B6A809C5FCB674118BA0 /* focus.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = focus.css; path = ../../ivBlock/ivBlockCore/focus.css; sourceTree = "<group>"; };
+		1A18B98CB334713B9EF6979B /* schedule.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = schedule.html; path = ../../ivBlock/ivBlockCore/schedule.html; sourceTree = "<group>"; };
+		DA11F761E9C9B38D426FAF8C /* schedule-init.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = schedule-init.js; path = ../../ivBlock/ivBlockCore/schedule-init.js; sourceTree = "<group>"; };
+		B08CD037679385AECA965F28 /* schedule.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = schedule.js; path = ../../ivBlock/ivBlockCore/schedule.js; sourceTree = "<group>"; };
 		899DFB1380536793ECCF59B5 /* accountability.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = accountability.js; path = ../../ivBlock/ivBlockCore/accountability.js; sourceTree = "<group>"; };
 		81A1089E64FAFD8228466676 /* strictness.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = strictness.js; path = ../../ivBlock/ivBlockCore/strictness.js; sourceTree = "<group>"; };
 		867FBC1F2E1B31640090CAFD /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = popup.css; path = ../../ivBlock/ivBlockCore/popup.css; sourceTree = "<group>"; };
@@ -389,6 +401,10 @@
 				867FBC112E1B31640090CAFD /* blocked.js */,
 				863FC9792ECD2BD30017989D /* buttons.css */,
 				867FBC1E2E1B31640090CAFD /* common.js */,
+				0786B6A809C5FCB674118BA0 /* focus.css */,
+				1A18B98CB334713B9EF6979B /* schedule.html */,
+				DA11F761E9C9B38D426FAF8C /* schedule-init.js */,
+				B08CD037679385AECA965F28 /* schedule.js */,
 				899DFB1380536793ECCF59B5 /* accountability.js */,
 				81A1089E64FAFD8228466676 /* strictness.js */,
 				868265C030335158007320C3 /* components.css */,
@@ -608,6 +624,10 @@
 				867FBC692E1B31640090CAFD /* override.html in Resources */,
 				867FBC7C2E1B31640090CAFD /* stats.js in Resources */,
 				867FBC722E1B31640090CAFD /* common.js in Resources */,
+				98DD348A020984AF2A429518 /* focus.css in Resources */,
+				6B97CAB7C3174D3483F688E8 /* schedule.html in Resources */,
+				18A7AE12E692AF7DD259920B /* schedule-init.js in Resources */,
+				5288F8961EDD704A2181B9C5 /* schedule.js in Resources */,
 				FEF73B7A9938637D66B1B1C1 /* accountability.js in Resources */,
 				EDD3FE3677ACBF13392BC792 /* strictness.js in Resources */,
 				867FBC742E1B31640090CAFD /* _locales in Resources */,
@@ -664,6 +684,10 @@
 				867FBC3F2E1B31640090CAFD /* override.html in Resources */,
 				867FBC522E1B31640090CAFD /* stats.js in Resources */,
 				867FBC482E1B31640090CAFD /* common.js in Resources */,
+				C911E8C1478F3D5B54F0703E /* focus.css in Resources */,
+				3460667611459125EFEAA937 /* schedule.html in Resources */,
+				D82A3879CD6354F6D37610E5 /* schedule-init.js in Resources */,
+				5234FF218C12E29FF4A1B4C0 /* schedule.js in Resources */,
 				DB6D38902325FC639EBCCD69 /* accountability.js in Resources */,
 				E32ECFA9B7EFF05BC67C527C /* strictness.js in Resources */,
 				867FBC4A2E1B31640090CAFD /* _locales in Resources */,
