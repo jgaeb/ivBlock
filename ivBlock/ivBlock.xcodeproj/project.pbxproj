@@ -58,6 +58,8 @@
 		867FBC452E1B31640090CAFD /* lockdown.js in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1B2E1B31640090CAFD /* lockdown.js */; };
 		867FBC472E1B31640090CAFD /* options.html in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1D2E1B31640090CAFD /* options.html */; };
 		867FBC482E1B31640090CAFD /* common.js in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1E2E1B31640090CAFD /* common.js */; };
+		DB6D38902325FC639EBCCD69 /* accountability.js in Resources */ = {isa = PBXBuildFile; fileRef = 899DFB1380536793ECCF59B5 /* accountability.js */; };
+		E32ECFA9B7EFF05BC67C527C /* strictness.js in Resources */ = {isa = PBXBuildFile; fileRef = 81A1089E64FAFD8228466676 /* strictness.js */; };
 		867FBC492E1B31640090CAFD /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1F2E1B31640090CAFD /* popup.css */; };
 		867FBC4A2E1B31640090CAFD /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC202E1B31640090CAFD /* _locales */; };
 		867FBC4B2E1B31640090CAFD /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC212E1B31640090CAFD /* content.js */; };
@@ -94,6 +96,8 @@
 		867FBC6F2E1B31640090CAFD /* lockdown.js in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1B2E1B31640090CAFD /* lockdown.js */; };
 		867FBC712E1B31640090CAFD /* options.html in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1D2E1B31640090CAFD /* options.html */; };
 		867FBC722E1B31640090CAFD /* common.js in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1E2E1B31640090CAFD /* common.js */; };
+		FEF73B7A9938637D66B1B1C1 /* accountability.js in Resources */ = {isa = PBXBuildFile; fileRef = 899DFB1380536793ECCF59B5 /* accountability.js */; };
+		EDD3FE3677ACBF13392BC792 /* strictness.js in Resources */ = {isa = PBXBuildFile; fileRef = 81A1089E64FAFD8228466676 /* strictness.js */; };
 		867FBC732E1B31640090CAFD /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC1F2E1B31640090CAFD /* popup.css */; };
 		867FBC742E1B31640090CAFD /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC202E1B31640090CAFD /* _locales */; };
 		867FBC752E1B31640090CAFD /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 867FBC212E1B31640090CAFD /* content.js */; };
@@ -219,6 +223,8 @@
 		867FBC1B2E1B31640090CAFD /* lockdown.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = lockdown.js; path = ../../ivBlock/ivBlockCore/lockdown.js; sourceTree = "<group>"; };
 		867FBC1D2E1B31640090CAFD /* options.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = options.html; path = ../../ivBlock/ivBlockCore/options.html; sourceTree = "<group>"; };
 		867FBC1E2E1B31640090CAFD /* common.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = common.js; path = ../../ivBlock/ivBlockCore/common.js; sourceTree = "<group>"; };
+		899DFB1380536793ECCF59B5 /* accountability.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = accountability.js; path = ../../ivBlock/ivBlockCore/accountability.js; sourceTree = "<group>"; };
+		81A1089E64FAFD8228466676 /* strictness.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = strictness.js; path = ../../ivBlock/ivBlockCore/strictness.js; sourceTree = "<group>"; };
 		867FBC1F2E1B31640090CAFD /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = popup.css; path = ../../ivBlock/ivBlockCore/popup.css; sourceTree = "<group>"; };
 		867FBC202E1B31640090CAFD /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = ../../ivBlock/ivBlockCore/_locales; sourceTree = "<group>"; };
 		867FBC212E1B31640090CAFD /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = ../../ivBlock/ivBlockCore/content.js; sourceTree = "<group>"; };
@@ -383,6 +389,8 @@
 				867FBC112E1B31640090CAFD /* blocked.js */,
 				863FC9792ECD2BD30017989D /* buttons.css */,
 				867FBC1E2E1B31640090CAFD /* common.js */,
+				899DFB1380536793ECCF59B5 /* accountability.js */,
+				81A1089E64FAFD8228466676 /* strictness.js */,
 				868265C030335158007320C3 /* components.css */,
 				867FBC082E1B31640090CAFD /* content.css */,
 				867FBC212E1B31640090CAFD /* content.js */,
@@ -600,6 +608,8 @@
 				867FBC692E1B31640090CAFD /* override.html in Resources */,
 				867FBC7C2E1B31640090CAFD /* stats.js in Resources */,
 				867FBC722E1B31640090CAFD /* common.js in Resources */,
+				FEF73B7A9938637D66B1B1C1 /* accountability.js in Resources */,
+				EDD3FE3677ACBF13392BC792 /* strictness.js in Resources */,
 				867FBC742E1B31640090CAFD /* _locales in Resources */,
 				867FBC732E1B31640090CAFD /* popup.css in Resources */,
 				867FBC7A2E1B31640090CAFD /* themes in Resources */,
@@ -654,6 +664,8 @@
 				867FBC3F2E1B31640090CAFD /* override.html in Resources */,
 				867FBC522E1B31640090CAFD /* stats.js in Resources */,
 				867FBC482E1B31640090CAFD /* common.js in Resources */,
+				DB6D38902325FC639EBCCD69 /* accountability.js in Resources */,
+				E32ECFA9B7EFF05BC67C527C /* strictness.js in Resources */,
 				867FBC4A2E1B31640090CAFD /* _locales in Resources */,
 				867FBC492E1B31640090CAFD /* popup.css in Resources */,
 				867FBC502E1B31640090CAFD /* themes in Resources */,
@@ -815,7 +827,7 @@
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = 869Y2586A8;
+				DEVELOPMENT_TEAM = VZYNSCUF6Z;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -880,7 +892,7 @@
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = 869Y2586A8;
+				DEVELOPMENT_TEAM = VZYNSCUF6Z;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -921,7 +933,7 @@
 					"-framework",
 					SafariServices,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = de.incuvolve.ivBlock.Extension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jgaeb.focus.Extension;
 				PRODUCT_NAME = "ivBlock Extension";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
@@ -955,7 +967,7 @@
 					"-framework",
 					SafariServices,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = de.incuvolve.ivBlock.Extension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jgaeb.focus.Extension;
 				PRODUCT_NAME = "ivBlock Extension";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -999,7 +1011,7 @@
 					"-framework",
 					WebKit,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = de.incuvolve.ivBlock;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jgaeb.focus;
 				PRODUCT_NAME = ivBlock;
 				SDKROOT = iphoneos;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -1041,7 +1053,7 @@
 					"-framework",
 					WebKit,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = de.incuvolve.ivBlock;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jgaeb.focus;
 				PRODUCT_NAME = ivBlock;
 				SDKROOT = iphoneos;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -1080,7 +1092,7 @@
 					"-framework",
 					SafariServices,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = de.incuvolve.ivBlock.Extension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jgaeb.focus.Extension;
 				PRODUCT_NAME = "ivBlock Extension";
 				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
@@ -1115,7 +1127,7 @@
 					"-framework",
 					SafariServices,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = de.incuvolve.ivBlock.Extension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jgaeb.focus.Extension;
 				PRODUCT_NAME = "ivBlock Extension";
 				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
@@ -1156,7 +1168,7 @@
 					"-framework",
 					WebKit,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = de.incuvolve.ivBlock;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jgaeb.focus;
 				PRODUCT_NAME = ivBlock;
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = macosx;
@@ -1197,7 +1209,7 @@
 					"-framework",
 					WebKit,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = de.incuvolve.ivBlock;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jgaeb.focus;
 				PRODUCT_NAME = ivBlock;
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = macosx;
